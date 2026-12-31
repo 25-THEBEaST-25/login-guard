@@ -29,7 +29,7 @@ a self-contained simulator for demonstrating and testing lockout logic.
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.11+
 - [pytest](https://pypi.org/project/pytest/) (only needed to run the test
   suite): `pip install -r requirements-dev.txt`
 

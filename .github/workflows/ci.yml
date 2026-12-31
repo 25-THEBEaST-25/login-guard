@@ -10,8 +10,13 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      # Supported-version policy (reviewed 2027-01-01): test only CPython
+      # releases that still receive upstream security fixes. Python 3.8, 3.9
+      # and 3.10 are end-of-life and were dropped deliberately — 3.8 is also
+      # no longer provided by the ubuntu-latest (26.04) runner image. Add the
+      # next release here once it ships a stable runner build.
       matrix:
-        python-version: ["3.8", "3.11", "3.12"]
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
 
     steps:
       - uses: actions/checkout@v4
