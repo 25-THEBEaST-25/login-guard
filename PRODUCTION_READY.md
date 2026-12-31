@@ -13,7 +13,7 @@ Status: **Complete**
 | `README.md`: what it does, how to run, example output, use cases | Done |
 | `.gitignore` | Done |
 | No hardcoded credentials or debug prints | Verified — the tool simulates fake credentials against no real system; all `print()` calls are intentional CLI output, not leftover debugging |
-| CI (GitHub Actions) running the test suite on every push/PR | Done — `.github/workflows/ci.yml`, matrix over Python 3.8/3.11/3.12 |
+| CI (GitHub Actions) running the test suite on every push/PR | Done — `.github/workflows/ci.yml`, matrix over Python 3.11/3.12/3.13/3.14 (3.8–3.10 dropped as end-of-life, 2027-01-01) |
 
 ## Verification performed
 
